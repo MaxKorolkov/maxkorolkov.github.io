@@ -1,0 +1,31 @@
+body {
+  font-family: sans-serif;
+  line-height: 1.5;
+  background-color: #f9f9f9;
+  color: #333333;
+}
+
+.contentWrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.linksWrap {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.link {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+}
+
+
+
+
